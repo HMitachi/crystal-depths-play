@@ -399,7 +399,7 @@ break
 default:s=null}s=A.X(s,t.N)
 return s},
 aMX(){var s=A.cF().b,r=s==null?null:s.canvasKitVariant
-s=A.aPv(A.aGD(B.Lf,r==null?"auto":r))
+s=A.aPv(A.aGD(B.Lg,r==null?"auto":r))
 return new A.a6(s,new A.aoX(),A.a_(s).i("a6<1,B>"))},
 aOR(a,b){return b+a},
 WC(){var s=0,r=A.Q(t.m),q,p,o,n
@@ -9284,7 +9284,7 @@ for(s=["door","gate","rune","stairs"],r=s.length,q=0;q<r;++q){p=s[q]
 n.$4("temple/portal_"+p+".jpg",384,o,new A.adp(p))}n.$4("temple/floor.jpg",512,512,A.aQi())
 n.$4("temple/ceiling.jpg",512,512,A.aQh())
 n.$4("temple/sky.jpg",2048,512,A.aQk())
-n.$4("temple/towers.png",2048,512,A.aQl())
+n.$4("temple/towers.webp",2048,512,A.aQl())
 n.$4("props/pillar.png",240,1024,A.aQj())},
 dB(a,b,c){var s=new A.adb(a,b,c)
 return(s.$1(16)<<16|s.$1(8)<<8|s.$1(0)|4278190080)>>>0},
@@ -12988,7 +12988,7 @@ case 4:s=l.a
 s===$&&A.a()
 s=A.bh(s,200)
 r=A.bh(A.ZY(l,B.pd,B.KF),24)
-q=A.bh(A.ZY(l,B.pd,B.Lq),32)
+q=A.bh(A.ZY(l,B.pd,B.Lr),32)
 p=A.bh(l.a,10)
 o=A.bh(l.a,12)
 l.d===$&&A.a()
@@ -20778,7 +20778,7 @@ r.toString
 A.dI(r)
 q=a.h(0,"swipeEdge")
 q.toString
-return new A.mr(s,r,B.L7[A.eh(q)])},
+return new A.mr(s,r,B.L8[A.eh(q)])},
 AZ:function AZ(a,b){this.a=a
 this.b=b},
 mr:function mr(a,b,c){this.a=a
@@ -26954,7 +26954,7 @@ if(b.$1(q))return q}return null},
 vX(){var s=0,r=A.Q(t.H)
 var $async$vX=A.R(function(a,b){if(a===1)return A.N(b,r)
 for(;;)switch(s){case 0:s=2
-return A.K(A.jo(new A.a6(B.Lv,A.aOB(),t.c9),t.H),$async$vX)
+return A.K(A.jo(new A.a6(B.L4,A.aOB(),t.c9),t.H),$async$vX)
 case 2:s=3
 return A.K(A.GF("hands/sword.png",!0),$async$vX)
 case 3:s=4
@@ -28437,7 +28437,7 @@ l.push(new A.e_(n[0],n[1],n[2],n[3],B.l4[m]))}return l},
 d_(a){var s,r,q=this.a
 q===$&&A.a()
 s=q.a.getGlyphPositionAtCoordinate(a.a,a.b)
-r=B.La[J.a7(s.affinity.value)]
+r=B.Lb[J.a7(s.affinity.value)]
 return new A.a1(J.a7(s.pos),r)},
 Jz(a){var s=this.a
 s===$&&A.a()
@@ -34516,7 +34516,7 @@ if(m.f!==B.oT){m.f=B.oT
 m.PT()}}return m.d.a.a_2(a)},
 PT(){var s,r
 for(s=this.w,r=0;r<s.length;++r)s[r].$1(this.f)},
-a_1(a){if(B.c.q(B.Lu,a))return this.f===B.hD
+a_1(a){if(B.c.q(B.Lv,a))return this.f===B.hD
 return!1}}
 A.a0u.prototype={
 $0(){return new A.hE(Date.now(),0,!1)},
@@ -44558,7 +44558,7 @@ else if(s.j(0,B.eO))o.aj(new A.ai7(o))
 else if(!o.gn6()){if(s.j(0,B.l8))o.vY(!1)
 if(s.j(0,B.po))o.vY(!0)
 if(s.j(0,B.hQ)&&o.a.c.ry===B.b3&&o.goV()==null)o.a.c.Lt()
-r=B.c.fP(B.L8,s)
+r=B.c.fP(B.L9,s)
 if(r>=0&&o.a.c.Lu(B.hL[r]))o.as=0
 q=B.c.fP(B.L2,s)
 p=o.EG()
@@ -45915,7 +45915,7 @@ case"lantern":s.push(new A.eP(a,b,0.85,B.KM,1.6,d,!0))
 break
 case"crystal":s.push(new A.eP(a,b,0.3,B.pa,1.3,d,!1))
 break
-default:s.push(new A.eP(a,b,0.15,B.L6,0.9,d,!1))}},
+default:s.push(new A.eP(a,b,0.15,B.L7,0.9,d,!1))}},
 abS(a,b,c){return B.c.cL(this.d,new A.a9Q(a,b,c))},
 aen(){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0=this,a1=a0.c
 for(s=a1.w,r=a0.e,q=0;q<s.length;++q){p=0
@@ -46123,7 +46123,7 @@ l=n===B.lV
 if(l||n===B.ix){n=e.a
 k=e.b
 q.push(new A.eP(n,k,0.5,B.M8,l?2.2:1.2,0,!0))
-p.push(1)}else if(n===B.iy){q.push(new A.eP(e.a,e.b,0.5,B.Lo,1,0,!0))
+p.push(1)}else if(n===B.iy){q.push(new A.eP(e.a,e.b,0.5,B.Lp,1,0,!0))
 p.push(1)}}for(r=s.Q,o=r.length,m*=8,j=0;j<r.length;r.length===o||(0,A.o)(r),++j){d=r[j]
 if(d.c==="brazier"&&d.d){n=d.a
 q.push(new A.eP(n,d.b,0.6,B.l1,2.2,n*3,!0))
@@ -46284,7 +46284,7 @@ $.A()
 g=A.M()
 g.sbT(A.arF(a,B.iV,B.H,i,B.bq))
 m.b6(new A.l(0,0,p,h),g)
-f=$.cb.h(0,"temple/towers.png")
+f=$.cb.h(0,"temple/towers.webp")
 if(f!=null){g=f.c
 e=r/(q*g)
 q=f.d
@@ -47179,7 +47179,7 @@ d=i*f
 if(!c.EH(c.ch+(i+e)*0.3,c.CW+(h+d)*0.3,0.27)){c.F6(e*m*0.8,d*m*0.8)
 break}}}},
 LO(a,b){var s,r,q,p,o,n,m,l,k
-for(s=1,r=0;r<3;++r){q=B.L5[r]
+for(s=1,r=0;r<3;++r){q=B.L6[r]
 p=this.cx+q
 o=Math.cos(p)
 n=Math.sin(p)
@@ -47381,7 +47381,7 @@ break
 default:s=r.p2
 break}return s},
 a_m(a){var s=this
-if(s.p1<=0||!B.c.q(B.Lr,a))return!1;--s.p1
+if(s.p1<=0||!B.c.q(B.Ls,a))return!1;--s.p1
 switch(a){case"attack":++s.fy
 break
 case"magic":++s.go
@@ -47741,7 +47741,7 @@ r=A.qu("Name",B.b1,10)
 q=k.f
 if(q.length===0)q=j
 q=A.awy(j,new A.fE(4,A.eL(12),B.mY),j,j,j,j,"",j,!0,new A.fE(4,A.eL(12),B.Ca),j,j,j,j,q,B.cY,!0,j,j,j,j,new A.fE(4,A.eL(12),B.Cb),j,j,j,j,j,j,j,j,j,"Your name",j,j,j,j,j,!0,j,j,j,!0,!0,!1,j,j,j,j,j,j,j,j,j,j,j,j,j,j)
-return A.dN(j,A.ac4(A.dA(A.b([A.hY(A.dM(A.b([g,B.a_r,B.cl,e,B.cl,r,B.e4,new A.Bh(k.d,q,B.VH,B.B1,B.UQ,B.UR,16,new A.al_(k),!0,j)],f),B.ay,B.ac,B.P),j,250),B.Aw,A.fv(A.dM(A.b([B.a_A,B.a_u,B.fr,k.DQ(B.bg,"icons/skill_arrow.png","Archer","Hunter's Bow","30 arrows",B.Kn),B.e5,k.DQ(B.bP,"icons/skill_lightning.png","Mage","Apprentice Wand","50 mana",B.Lk),B.e5,k.DQ(B.b3,"icons/skill_shield_charge.png","Knight","Sword + Shield","100 stamina",B.M7),B.cl,A.dA(A.b([A.qu("In your bag",B.b1,10),B.fq,A.id(i,24,1,j),B.a_j,A.id(i,24,1,B.jM),B.a_v,A.id("items/coins.png",24,1,j),B.a_n,B.fs,A.aq8("Register",k.ga88(),16,44,160)],f),B.U,B.P)],f),B.ay,B.ac,B.P),1)],f),B.ay,B.P)),B.A,B.jF,B.js,j,j,j,new A.aF(h.a+20,14,h.c+20,10),j)}}
+return A.dN(j,A.ac4(A.dA(A.b([A.hY(A.dM(A.b([g,B.a_r,B.cl,e,B.cl,r,B.e4,new A.Bh(k.d,q,B.VH,B.B1,B.UQ,B.UR,16,new A.al_(k),!0,j)],f),B.ay,B.ac,B.P),j,250),B.Aw,A.fv(A.dM(A.b([B.a_A,B.a_u,B.fr,k.DQ(B.bg,"icons/skill_arrow.png","Archer","Hunter's Bow","30 arrows",B.Kn),B.e5,k.DQ(B.bP,"icons/skill_lightning.png","Mage","Apprentice Wand","50 mana",B.Ll),B.e5,k.DQ(B.b3,"icons/skill_shield_charge.png","Knight","Sword + Shield","100 stamina",B.M7),B.cl,A.dA(A.b([A.qu("In your bag",B.b1,10),B.fq,A.id(i,24,1,j),B.a_j,A.id(i,24,1,B.jM),B.a_v,A.id("items/coins.png",24,1,j),B.a_n,B.fs,A.aq8("Register",k.ga88(),16,44,160)],f),B.U,B.P)],f),B.ay,B.ac,B.P),1)],f),B.ay,B.P)),B.A,B.jF,B.js,j,j,j,new A.aF(h.a+20,14,h.c+20,10),j)}}
 A.akX.prototype={
 $0(){return this.a.f="Type a name first"},
 $S:0}
@@ -52679,7 +52679,7 @@ A.ur.prototype={
 H(){return"_CornerId."+this.b}}
 A.lh.prototype={}
 A.rO.prototype={
-kP(){var s,r,q,p=this,o=A.aO1(B.Ln,new A.a5L(p,p.b.gaH().N(0,p.a.gaH()))),n=p.a
+kP(){var s,r,q,p=this,o=A.aO1(B.Lo,new A.a5L(p,p.b.gaH().N(0,p.a.gaH()))),n=p.a
 n.toString
 s=o.a
 r=p.oZ(n,s)
@@ -56590,7 +56590,7 @@ $3(a,b,c){return new A.nq(b,this.a,!1,c,null)},
 $S:176}
 A.KA.prototype={
 a49(a){var s=t.Tr
-s=A.X(new A.a6(B.Lm,new A.a6X(a),s),s.i("an.E"))
+s=A.X(new A.a6(B.Ln,new A.a6X(a),s),s.i("an.E"))
 return s},
 j(a,b){if(b==null)return!1
 if(this===b)return!0
@@ -92587,10 +92587,10 @@ B.a11=new A.mW(0,"auto")
 B.a12=new A.mW(1,"contain")
 B.Bk=new A.mW(2,"cover")
 B.JE=s([B.a11,B.a12,B.Bk],A.ae("u<mW>"))
-B.Lp=s([1373.2198709594231,-1100.4251190754821,-7.278681089101213],t.n)
+B.Lq=s([1373.2198709594231,-1100.4251190754821,-7.278681089101213],t.n)
 B.L0=s([-271.815969077903,559.6580465940733,-32.46047482791194],t.n)
 B.Mt=s([1.9622899599665666,-57.173814538844006,308.7233197812385],t.n)
-B.JG=s([B.Lp,B.L0,B.Mt],t.zg)
+B.JG=s([B.Lq,B.L0,B.Mt],t.zg)
 B.zs=new A.S(1,0)
 B.zt=new A.S(-1,0)
 B.zp=new A.S(0,1)
@@ -92609,8 +92609,8 @@ B.Ja=new A.jq(B.J2,!1,0,"png")
 B.J0=new A.kw(B.M9,B.Ja,0,"png")
 B.Ma=s([71,73,70,56,55,97],t.Z)
 B.J_=new A.kw(B.Ma,B.hG,1,"gif87a")
-B.Ll=s([71,73,70,56,57,97],t.Z)
-B.IZ=new A.kw(B.Ll,B.hG,2,"gif89a")
+B.Lm=s([71,73,70,56,57,97],t.Z)
+B.IZ=new A.kw(B.Lm,B.hG,2,"gif89a")
 B.JI=s([255,216,255],t.Z)
 B.J3=new A.m_(2,"jpeg")
 B.Je=new A.jq(B.J3,!1,3,"jpeg")
@@ -92661,12 +92661,12 @@ B.LV=s([2.33888662,1.28698796],t.n)
 B.LY=s([2.48660575,1.36351941],t.n)
 B.KB=s([2.62226596,1.44717976],t.n)
 B.KK=s([2.7514899,1.53385819],t.n)
-B.Lh=s([3.36298265,1.98288283],t.n)
+B.Li=s([3.36298265,1.98288283],t.n)
 B.KU=s([4.08649929,2.23811846],t.n)
-B.L9=s([4.85481134,2.47563463],t.n)
+B.La=s([4.85481134,2.47563463],t.n)
 B.KG=s([5.62945551,2.72948597],t.n)
 B.KQ=s([6.43023796,2.98020421],t.n)
-B.pb=s([B.KP,B.JL,B.LV,B.LY,B.KB,B.KK,B.Lh,B.KU,B.L9,B.KG,B.KQ],t.zg)
+B.pb=s([B.KP,B.JL,B.LV,B.LY,B.KB,B.KK,B.Li,B.KU,B.La,B.KG,B.KQ],t.zg)
 B.i=new A.e(0,0)
 B.Cl=new A.dL(0,B.bT,B.nS,B.i,18)
 B.Ky=s([B.Cl],t.sq)
@@ -92714,11 +92714,12 @@ B.dO=new A.f(122)
 B.hP=new A.f(120)
 B.hZ=new A.f(99)
 B.L2=s([B.dO,B.hP,B.hZ],t.w3)
-B.L5=s([0,-0.35,0.35],t.n)
-B.L6=s([0.45,0.9,0.75],t.n)
+B.L4=s(["textures/wall_rock.jpg","textures/wall_camp.jpg","textures/floor_cave.jpg","textures/ceiling_cave.jpg","textures/wall_door.jpg","textures/wall_gate.jpg","textures/wall_stairs.jpg","textures/wall_rune.jpg","decor/torch.png","decor/crystal.png","decor/stalagmites.png","decor/rubble.png","decor/grass.png","decor/stalactites.png","decor/roots.png","decor/mushrooms.png","decor/mushrooms_glow.png","decor/lantern.png","decor/web_hang.png","decor/glowworms.png","decor/campfire.png","decor/pickaxe.png","decor/backpack.png","decals/puddle.png","decals/pebbles.png","decals/crack.png","decals/scorch.png","sprites/slime.png","sprites/goblin.png","sprites/goblin_archer.png","sprites/bat.png","sprites/kobold.png","items/coins.png","items/diamond.png","items/potion.png","items/key.png","items/chest.png","items/scroll.png","items/bow.png","equipment/quiver.png","equipment/vest.png","equipment/wand.png","equipment/sword.png","equipment/shield.png","props/barrel.png","props/crates.png","props/brazier.png","props/brazier_lit.png","props/crystal.png","hands/bow.png","hands/bow_drawn.png","hands/wand.png","hands/wand_cast.png","hands/sword.png","hands/shield.png","hands/drink.png","icons/skill_arrow.png","icons/skill_power_arrow.png","icons/skill_triple_shot.png","icons/skill_fire_arrow.png","icons/skill_ice_arrow.png","icons/skill_lightning.png","icons/skill_fireball.png","icons/skill_fire_burst.png","icons/skill_wind_blade.png","icons/skill_shield_charge.png","icons/skill_spin_slash.png","icons/hud_bow.png","icons/hud_wand.png","icons/hud_sword_shield.png","icons/hud_potion.png","icons/hud_mana_potion.png","icons/hud_map.png","icons/hud_profile.png","icons/hud_shield.png","icons/hud_slash.png","icons/hud_key.png","icons/hud_skill_point.png","ui/avatar_female.png","ui/avatar_male.png","ui/merchant.png","temple/wall_plain.jpg","temple/wall_ivy.jpg","temple/wall_relief.jpg","temple/wall_roots.jpg","temple/wall_water.jpg","temple/wall_breach.webp","temple/portal_door.jpg","temple/portal_gate.jpg","temple/portal_rune.jpg","temple/portal_stairs.jpg","temple/floor.jpg","temple/ceiling.jpg","temple/sky.jpg","temple/towers.webp","temple/vines.png","temple/moss_beard.png","temple/flower_vine.png","temple/sunbeam.png","props/pillar.png","props/pillar_broken.png","props/lion_statue.png","props/stone_lantern.png","props/urn.png","props/ferns.png","props/fallen_block.png","decals/medallion.png"],t.s)
+B.L6=s([0,-0.35,0.35],t.n)
+B.L7=s([0.45,0.9,0.75],t.n)
 B.AE=new A.AZ(0,"left")
 B.AF=new A.AZ(1,"right")
-B.L7=s([B.AE,B.AF],A.ae("u<AZ>"))
+B.L8=s([B.AE,B.AF],A.ae("u<AZ>"))
 B.RX=new A.uW(["Health potion","items/potion.png",null,15,"Heals 50 health"])
 B.RW=new A.uW(["Mana potion","items/potion.png",B.jM,15,"Refills 30 mana"])
 B.RY=new A.uW(["10 arrows","equipment/quiver.png",null,8,"For the bow and its skills"])
@@ -92726,28 +92727,28 @@ B.hM=s([B.RX,B.RW,B.RY],A.ae("u<+(B,B,j?,r,B)>"))
 B.lc=new A.f(49)
 B.ld=new A.f(50)
 B.le=new A.f(51)
-B.L8=s([B.lc,B.ld,B.le],t.w3)
+B.L9=s([B.lc,B.ld,B.le],t.w3)
 B.a4=new A.Bc(0,"upstream")
-B.La=s([B.a4,B.k],A.ae("u<Bc>"))
+B.Lb=s([B.a4,B.k],A.ae("u<Bc>"))
 B.au=new A.Bg(0,"rtl")
 B.X=new A.Bg(1,"ltr")
 B.l4=s([B.au,B.X],A.ae("u<Bg>"))
 B.Dz=new A.qN(0,"auto")
 B.DA=new A.qN(1,"full")
 B.DB=new A.qN(2,"chromium")
-B.Lf=s([B.Dz,B.DA,B.DB],A.ae("u<qN>"))
+B.Lg=s([B.Dz,B.DA,B.DB],A.ae("u<qN>"))
 B.R8=new A.S("Flick","Lightning")
 B.Ri=new A.S("Scroll","Fireball on floor 2")
-B.Lk=s([B.R8,B.Ri],t.Wy)
+B.Ll=s([B.R8,B.Ri],t.Wy)
 B.bK=new A.eU(1,"fuchsia")
-B.Lm=s([B.ap,B.bK,B.Q,B.bv,B.aO,B.bw],A.ae("u<eU>"))
+B.Ln=s([B.ap,B.bK,B.Q,B.bv,B.aO,B.bw],A.ae("u<eU>"))
 B.ph=s([B.zs,B.zp,B.zt,B.zq],t.gX)
 B.M6=s(["################################","#,,,,U,,,,,,,######T#####T######","#,,,,,,,,,,,,###u............h.#","#,,o,,,,,,o,G###..o..o..o..o...#","#,,,,,P,,,,,,D.................#","#,,,,,,,,,,,G#........2........#","#,,,,,,,b,,,,###..o..o..o..o.a.#","#,,o,U,,,,o,,###u.............i#","#,,,,,,,,,,,,###T##########..###","####,,#####################..###","####,,#################T###..###","#,,U,,,,,U,,,##T#####..........#","#,,,,,4,,,,,G##........1.c..k..#","#,,g,,,,,,,,,##..m.............#","#,,,,,,,,,,,,........#####T#####","#i,,,,,,,,,,,........#.........#","#,,,,,,,,h,,,##......L..c..5...#","#,b,,,,,,,,xG##.C..2.#.......>.#","#,,,,,,,U,,,,##......#........Z#","################################"],t.s)
 B.Il=new A.rp("The Temple Gate","Find the key to the barred stairs",B.M6)
 B.Mm=s(["################################","##T#############T###############","##.....u#####......#############","##...s..#####.1.F..#############","##......#####......#############","##.h....#######..#########T#####","##i.....###,U,,,,,,,U##.......u#","####..#####,,,,,,,,,,##......m.#","#U,,,,,,,##,,o,,,,o,,##........#","#,,,,,,,,##G,,,,,,,,,##....F...#","#,,P,,,,,..,,,,F,,,,,..........T","#,,,,,,,,..,,,,,,,,,,....2.....#","#,,,,,b,,##G,,,,,,o,5##...a.c..#","#U,,,,,,,##,,o,,,,,,,##........#","###########,U,,,,,,,U###########","############..###.##############","###########..4.##R######T#######","##########T.C..#...Z..2........#","###########....#.........c...>.#","################################"],t.s)
 B.In=new A.rp("The Court of Braziers","Light the three braziers to open the rune door",B.Mm)
-B.L4=s(["############T######T############","#U,,,,,,,,##...........##,,,,,U#","#,,,,,,b,G##..o..o..o..##G,,c,,#","#,,P,,,,,,...............,,2,,,#","#,,,,,,,,,...............,,,,,,#","#,,,,,,,,G##..o..o..o..##G,,k,,#","#U,,,,,,,,##...........##,,,,,,#","####,,##########..#######,,,,3,#","####,,##########..#######,2,,,,#","####,,#########T..#######,,,,,U#","#U,,,,,,,,##...........#########","#,,,,,,,,,##..o..5..o..##......#","#,,a,,,,,,##..o.....o.u........T","#,,,,,,,,,##i..................#","#,,,,4,,,,##......####T####L####","#,,,,,,,,G......x.#............#","#,,,,,,h,,........T...3........#","#,g,,,,,,U##.C.2..#......5...>.#","#,,,,,,,,,##......#............#","################################"],t.s)
-B.Im=new A.rp("The Overgrown Halls","Find the key to the barred stairs. Goblins guard it",B.L4)
+B.L5=s(["############T######T############","#U,,,,,,,,##...........##,,,,,U#","#,,,,,,b,G##..o..o..o..##G,,c,,#","#,,P,,,,,,...............,,2,,,#","#,,,,,,,,,...............,,,,,,#","#,,,,,,,,G##..o..o..o..##G,,k,,#","#U,,,,,,,,##...........##,,,,,,#","####,,##########..#######,,,,3,#","####,,##########..#######,2,,,,#","####,,#########T..#######,,,,,U#","#U,,,,,,,,##...........#########","#,,,,,,,,,##..o..5..o..##......#","#,,a,,,,,,##..o.....o.u........T","#,,,,,,,,,##i..................#","#,,,,4,,,,##......####T####L####","#,,,,,,,,G......x.#............#","#,,,,,,h,,........T...3........#","#,g,,,,,,U##.C.2..#......5...>.#","#,,,,,,,,,##......#............#","################################"],t.s)
+B.Im=new A.rp("The Overgrown Halls","Find the key to the barred stairs. Goblins guard it",B.L5)
 B.pi=s([B.Il,B.In,B.Im],A.ae("u<rp>"))
 B.Bm=new A.ur(0,"topLeft")
 B.Bp=new A.ur(3,"bottomRight")
@@ -92757,12 +92758,11 @@ B.Bn=new A.ur(1,"topRight")
 B.Bo=new A.ur(2,"bottomLeft")
 B.a1m=new A.lh(B.Bn,B.Bo)
 B.a1n=new A.lh(B.Bo,B.Bn)
-B.Ln=s([B.a1l,B.a1o,B.a1m,B.a1n],A.ae("u<lh>"))
-B.Lo=s([0.6,0.85,1],t.n)
-B.Lq=s([35,30,20,25,30,35,30,25,25],t.n)
-B.Lr=s(["attack","magic","defence","speed"],t.s)
-B.Lu=s(["click","scroll"],t.s)
-B.Lv=s(["textures/wall_rock.jpg","textures/wall_camp.jpg","textures/floor_cave.jpg","textures/ceiling_cave.jpg","textures/wall_door.jpg","textures/wall_gate.jpg","textures/wall_stairs.jpg","textures/wall_rune.jpg","decor/torch.png","decor/crystal.png","decor/stalagmites.png","decor/rubble.png","decor/grass.png","decor/stalactites.png","decor/roots.png","decor/mushrooms.png","decor/mushrooms_glow.png","decor/lantern.png","decor/web_hang.png","decor/glowworms.png","decor/campfire.png","decor/pickaxe.png","decor/backpack.png","decals/puddle.png","decals/pebbles.png","decals/crack.png","decals/scorch.png","sprites/slime.png","sprites/goblin.png","sprites/goblin_archer.png","sprites/bat.png","sprites/kobold.png","items/coins.png","items/diamond.png","items/potion.png","items/key.png","items/chest.png","items/scroll.png","items/bow.png","equipment/quiver.png","equipment/vest.png","equipment/wand.png","equipment/sword.png","equipment/shield.png","props/barrel.png","props/crates.png","props/brazier.png","props/brazier_lit.png","props/crystal.png","hands/bow.png","hands/bow_drawn.png","hands/wand.png","hands/wand_cast.png","hands/sword.png","hands/shield.png","hands/drink.png","icons/skill_arrow.png","icons/skill_power_arrow.png","icons/skill_triple_shot.png","icons/skill_fire_arrow.png","icons/skill_ice_arrow.png","icons/skill_lightning.png","icons/skill_fireball.png","icons/skill_fire_burst.png","icons/skill_wind_blade.png","icons/skill_shield_charge.png","icons/skill_spin_slash.png","icons/hud_bow.png","icons/hud_wand.png","icons/hud_sword_shield.png","icons/hud_potion.png","icons/hud_mana_potion.png","icons/hud_map.png","icons/hud_profile.png","icons/hud_shield.png","icons/hud_slash.png","icons/hud_key.png","icons/hud_skill_point.png","ui/avatar_female.png","ui/avatar_male.png","ui/merchant.png","temple/wall_plain.jpg","temple/wall_ivy.jpg","temple/wall_relief.jpg","temple/wall_roots.jpg","temple/wall_water.jpg","temple/wall_breach.webp","temple/portal_door.jpg","temple/portal_gate.jpg","temple/portal_rune.jpg","temple/portal_stairs.jpg","temple/floor.jpg","temple/ceiling.jpg","temple/sky.jpg","temple/towers.png","temple/vines.png","temple/moss_beard.png","temple/flower_vine.png","temple/sunbeam.png","props/pillar.png","props/pillar_broken.png","props/lion_statue.png","props/stone_lantern.png","props/urn.png","props/ferns.png","props/fallen_block.png","decals/medallion.png"],t.s)
+B.Lo=s([B.a1l,B.a1o,B.a1m,B.a1n],A.ae("u<lh>"))
+B.Lp=s([0.6,0.85,1],t.n)
+B.Lr=s([35,30,20,25,30,35,30,25,25],t.n)
+B.Ls=s(["attack","magic","defence","speed"],t.s)
+B.Lv=s(["click","scroll"],t.s)
 B.Ct=new A.qB()
 B.ip=new A.M4(1,"page")
 B.iq=new A.em(B.bo,B.ip)
@@ -93444,28 +93444,28 @@ B.Kb=s([54,null,null,8589935158],t.Z)
 B.Kc=s([55,null,null,8589935159],t.Z)
 B.Kd=s([56,null,null,8589935160],t.Z)
 B.Kf=s([57,null,null,8589935161],t.Z)
-B.Lb=s([8589934852,8589934852,8589934853,null],t.Z)
+B.Lc=s([8589934852,8589934852,8589934853,null],t.Z)
 B.JO=s([4294967555,null,4294967555,null],t.Z)
 B.JP=s([4294968065,null,null,8589935154],t.Z)
 B.JQ=s([4294968066,null,null,8589935156],t.Z)
 B.JR=s([4294968067,null,null,8589935158],t.Z)
 B.JS=s([4294968068,null,null,8589935160],t.Z)
 B.JX=s([4294968321,null,null,8589935157],t.Z)
-B.Lc=s([8589934848,8589934848,8589934849,null],t.Z)
+B.Ld=s([8589934848,8589934848,8589934849,null],t.Z)
 B.JN=s([4294967423,null,null,8589935150],t.Z)
 B.JT=s([4294968069,null,null,8589935153],t.Z)
 B.JM=s([4294967309,null,null,8589935117],t.Z)
 B.JU=s([4294968070,null,null,8589935159],t.Z)
 B.JY=s([4294968327,null,null,8589935152],t.Z)
-B.Ld=s([8589934854,8589934854,8589934855,null],t.Z)
+B.Le=s([8589934854,8589934854,8589934855,null],t.Z)
 B.JV=s([4294968071,null,null,8589935155],t.Z)
 B.JW=s([4294968072,null,null,8589935161],t.Z)
-B.Le=s([8589934850,8589934850,8589934851,null],t.Z)
-B.vm=new A.c6(["*",B.JZ,"+",B.K_,"-",B.K0,".",B.K1,"/",B.K2,"0",B.K3,"1",B.K4,"2",B.K6,"3",B.K8,"4",B.K9,"5",B.Ka,"6",B.Kb,"7",B.Kc,"8",B.Kd,"9",B.Kf,"Alt",B.Lb,"AltGraph",B.JO,"ArrowDown",B.JP,"ArrowLeft",B.JQ,"ArrowRight",B.JR,"ArrowUp",B.JS,"Clear",B.JX,"Control",B.Lc,"Delete",B.JN,"End",B.JT,"Enter",B.JM,"Home",B.JU,"Insert",B.JY,"Meta",B.Ld,"PageDown",B.JV,"PageUp",B.JW,"Shift",B.Le],A.ae("c6<B,V<r?>>"))
+B.Lf=s([8589934850,8589934850,8589934851,null],t.Z)
+B.vm=new A.c6(["*",B.JZ,"+",B.K_,"-",B.K0,".",B.K1,"/",B.K2,"0",B.K3,"1",B.K4,"2",B.K6,"3",B.K8,"4",B.K9,"5",B.Ka,"6",B.Kb,"7",B.Kc,"8",B.Kd,"9",B.Kf,"Alt",B.Lc,"AltGraph",B.JO,"ArrowDown",B.JP,"ArrowLeft",B.JQ,"ArrowRight",B.JR,"ArrowUp",B.JS,"Clear",B.JX,"Control",B.Ld,"Delete",B.JN,"End",B.JT,"Enter",B.JM,"Home",B.JU,"Insert",B.JY,"Meta",B.Le,"PageDown",B.JV,"PageUp",B.JW,"Shift",B.Lf],A.ae("c6<B,V<r?>>"))
 B.Ke=s([B.pw,null,null,B.v9],t.L)
 B.LT=s([B.uZ,null,null,B.va],t.L)
 B.KO=s([B.v_,null,null,B.vb],t.L)
-B.Lg=s([B.v0,null,null,B.d6],t.L)
+B.Lh=s([B.v0,null,null,B.d6],t.L)
 B.JD=s([B.v1,null,null,B.vc],t.L)
 B.Mb=s([B.v2,null,null,B.lk],t.L)
 B.M5=s([B.lc,null,null,B.eW],t.L)
@@ -93485,7 +93485,7 @@ B.KX=s([B.bI,null,null,B.d9],t.L)
 B.Mh=s([B.bN,null,null,B.da],t.L)
 B.M_=s([B.lb,null,null,B.ll],t.L)
 B.Kq=s([B.eT,B.eT,B.hV,null],t.L)
-B.Ls=s([B.aW,null,null,B.d6],t.L)
+B.Lt=s([B.aW,null,null,B.d6],t.L)
 B.KY=s([B.d4,null,null,B.eW],t.L)
 B.Kj=s([B.hR,null,null,B.lj],t.L)
 B.KZ=s([B.d5,null,null,B.eY],t.L)
@@ -93494,7 +93494,7 @@ B.Kr=s([B.eV,B.eV,B.hX,null],t.L)
 B.L_=s([B.eQ,null,null,B.eX],t.L)
 B.LB=s([B.eR,null,null,B.eZ],t.L)
 B.Ks=s([B.cc,B.cc,B.cH,null],t.L)
-B.Oa=new A.c6(["*",B.Ke,"+",B.LT,"-",B.KO,".",B.Lg,"/",B.JD,"0",B.Mb,"1",B.M5,"2",B.Km,"3",B.Mj,"4",B.M2,"5",B.Kk,"6",B.JJ,"7",B.Kx,"8",B.LU,"9",B.LW,"Alt",B.Kp,"AltGraph",B.Mc,"ArrowDown",B.KV,"ArrowLeft",B.KW,"ArrowRight",B.KX,"ArrowUp",B.Mh,"Clear",B.M_,"Control",B.Kq,"Delete",B.Ls,"End",B.KY,"Enter",B.Kj,"Home",B.KZ,"Insert",B.M0,"Meta",B.Kr,"PageDown",B.L_,"PageUp",B.LB,"Shift",B.Ks],A.ae("c6<B,V<f?>>"))
+B.Oa=new A.c6(["*",B.Ke,"+",B.LT,"-",B.KO,".",B.Lh,"/",B.JD,"0",B.Mb,"1",B.M5,"2",B.Km,"3",B.Mj,"4",B.M2,"5",B.Kk,"6",B.JJ,"7",B.Kx,"8",B.LU,"9",B.LW,"Alt",B.Kp,"AltGraph",B.Mc,"ArrowDown",B.KV,"ArrowLeft",B.KW,"ArrowRight",B.KX,"ArrowUp",B.Mh,"Clear",B.M_,"Control",B.Kq,"Delete",B.Lt,"End",B.KY,"Enter",B.Kj,"Home",B.KZ,"Insert",B.M0,"Meta",B.Kr,"PageDown",B.L_,"PageUp",B.LB,"Shift",B.Ks],A.ae("c6<B,V<f?>>"))
 B.vv={barrel:0,crates:1,brazier:2,crystal:3,pillar:4,pillar_broken:5,lion_statue:6,stone_lantern:7,urn:8,ferns:9,fallen_block:10,rubble_heap:11}
 B.Ob=new A.bl(B.vv,[0.44,0.6,0.47,0.66,4.5,1.6,2.3,1.15,0.5,0.45,0.6,0.5],t.dW)
 B.Oc=new A.bl(B.vv,[0.16,0.24,0.13,0.22,0.4,0.35,0.5,0.22,0.18,0.05,0.35,0.3],t.dW)
@@ -93510,12 +93510,12 @@ B.OS={KeyA:0,KeyB:1,KeyC:2,KeyD:3,KeyE:4,KeyF:5,KeyG:6,KeyH:7,KeyI:8,KeyJ:9,KeyK
 B.vn=new A.bl(B.OS,["a","b","c","d","e","f","g","h","i","j","k","l","m","n","o","p","q","r","s","t","u","v","w","x","y","z","1","2","3","4","5","6","7","8","9","0","-","=","[","]","\\",";","'","`",",",".","/"],t.li)
 B.OQ={"zh-Hant":0,"zh-TW":1,"zh-MO":2,"zh-HK":3,ja:4,ko:5,zh:6,"zh-Hans":7,"zh-CN":8}
 B.l3=s(["Noto Sans TC"],t.s)
-B.Lj=s(["Noto Sans HK","Noto Sans TC"],t.s)
+B.Lk=s(["Noto Sans HK","Noto Sans TC"],t.s)
 B.Kh=s(["Noto Sans JP"],t.s)
 B.JK=s(["Noto Sans KR"],t.s)
 B.pg=s(["Noto Sans SC"],t.s)
 B.Mp=s(["Noto Sans SC","Noto Sans TC"],t.s)
-B.i5=new A.bl(B.OQ,[B.l3,B.l3,B.l3,B.Lj,B.Kh,B.JK,B.pg,B.pg,B.Mp],t.VJ)
+B.i5=new A.bl(B.OQ,[B.l3,B.l3,B.l3,B.Lk,B.Kh,B.JK,B.pg,B.pg,B.Mp],t.VJ)
 B.OM={Abort:0,Again:1,AltLeft:2,AltRight:3,ArrowDown:4,ArrowLeft:5,ArrowRight:6,ArrowUp:7,AudioVolumeDown:8,AudioVolumeMute:9,AudioVolumeUp:10,Backquote:11,Backslash:12,Backspace:13,BracketLeft:14,BracketRight:15,BrightnessDown:16,BrightnessUp:17,BrowserBack:18,BrowserFavorites:19,BrowserForward:20,BrowserHome:21,BrowserRefresh:22,BrowserSearch:23,BrowserStop:24,CapsLock:25,Comma:26,ContextMenu:27,ControlLeft:28,ControlRight:29,Convert:30,Copy:31,Cut:32,Delete:33,Digit0:34,Digit1:35,Digit2:36,Digit3:37,Digit4:38,Digit5:39,Digit6:40,Digit7:41,Digit8:42,Digit9:43,DisplayToggleIntExt:44,Eject:45,End:46,Enter:47,Equal:48,Escape:49,Esc:50,F1:51,F10:52,F11:53,F12:54,F13:55,F14:56,F15:57,F16:58,F17:59,F18:60,F19:61,F2:62,F20:63,F21:64,F22:65,F23:66,F24:67,F3:68,F4:69,F5:70,F6:71,F7:72,F8:73,F9:74,Find:75,Fn:76,FnLock:77,GameButton1:78,GameButton10:79,GameButton11:80,GameButton12:81,GameButton13:82,GameButton14:83,GameButton15:84,GameButton16:85,GameButton2:86,GameButton3:87,GameButton4:88,GameButton5:89,GameButton6:90,GameButton7:91,GameButton8:92,GameButton9:93,GameButtonA:94,GameButtonB:95,GameButtonC:96,GameButtonLeft1:97,GameButtonLeft2:98,GameButtonMode:99,GameButtonRight1:100,GameButtonRight2:101,GameButtonSelect:102,GameButtonStart:103,GameButtonThumbLeft:104,GameButtonThumbRight:105,GameButtonX:106,GameButtonY:107,GameButtonZ:108,Help:109,Home:110,Hyper:111,Insert:112,IntlBackslash:113,IntlRo:114,IntlYen:115,KanaMode:116,KeyA:117,KeyB:118,KeyC:119,KeyD:120,KeyE:121,KeyF:122,KeyG:123,KeyH:124,KeyI:125,KeyJ:126,KeyK:127,KeyL:128,KeyM:129,KeyN:130,KeyO:131,KeyP:132,KeyQ:133,KeyR:134,KeyS:135,KeyT:136,KeyU:137,KeyV:138,KeyW:139,KeyX:140,KeyY:141,KeyZ:142,KeyboardLayoutSelect:143,Lang1:144,Lang2:145,Lang3:146,Lang4:147,Lang5:148,LaunchApp1:149,LaunchApp2:150,LaunchAssistant:151,LaunchControlPanel:152,LaunchMail:153,LaunchScreenSaver:154,MailForward:155,MailReply:156,MailSend:157,MediaFastForward:158,MediaPause:159,MediaPlay:160,MediaPlayPause:161,MediaRecord:162,MediaRewind:163,MediaSelect:164,MediaStop:165,MediaTrackNext:166,MediaTrackPrevious:167,MetaLeft:168,MetaRight:169,MicrophoneMuteToggle:170,Minus:171,NonConvert:172,NumLock:173,Numpad0:174,Numpad1:175,Numpad2:176,Numpad3:177,Numpad4:178,Numpad5:179,Numpad6:180,Numpad7:181,Numpad8:182,Numpad9:183,NumpadAdd:184,NumpadBackspace:185,NumpadClear:186,NumpadClearEntry:187,NumpadComma:188,NumpadDecimal:189,NumpadDivide:190,NumpadEnter:191,NumpadEqual:192,NumpadMemoryAdd:193,NumpadMemoryClear:194,NumpadMemoryRecall:195,NumpadMemoryStore:196,NumpadMemorySubtract:197,NumpadMultiply:198,NumpadParenLeft:199,NumpadParenRight:200,NumpadSubtract:201,Open:202,PageDown:203,PageUp:204,Paste:205,Pause:206,Period:207,Power:208,PrintScreen:209,PrivacyScreenToggle:210,Props:211,Quote:212,Resume:213,ScrollLock:214,Select:215,SelectTask:216,Semicolon:217,ShiftLeft:218,ShiftRight:219,ShowAllWindows:220,Slash:221,Sleep:222,Space:223,Super:224,Suspend:225,Tab:226,Turbo:227,Undo:228,WakeUp:229,ZoomToggle:230}
 B.yv=new A.q(458907)
 B.yb=new A.q(458873)
@@ -94199,9 +94199,9 @@ B.Ts=new A.df(B.OL,105,t.fF)
 B.FS=new A.j(0.23529411764705882,0,0,0,B.f)
 B.P3=new A.e(0,4)
 B.Co=new A.dL(0.5,B.bT,B.FS,B.P3,10)
-B.Lt=s([B.Co],t.sq)
+B.Lu=s([B.Co],t.sq)
 B.S9=new A.jE(B.mW,B.z)
-B.Tv=new A.iK(null,null,null,B.Lt,B.S9)
+B.Tv=new A.iK(null,null,null,B.Lu,B.S9)
 B.Tw=new A.AA(null)
 B.A5=new A.l_(0,"arrow")
 B.lU=new A.l_(1,"powerArrow")
@@ -94435,8 +94435,8 @@ B.Fp=new A.j(1,0.6235294117647059,0.8941176470588236,1,B.f)
 B.Yx=new A.k(!0,B.Fp,null,null,null,null,14,B.a_,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.iT=new A.k(!0,B.b1,null,null,null,null,10,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.Tt=new A.jI(B.m,B.i,4)
-B.Li=s([B.Tt],t.kO)
-B.YF=new A.k(!0,B.a8,null,null,null,null,14,B.d1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.Li,null,null,null)
+B.Lj=s([B.Tt],t.kO)
+B.YF=new A.k(!0,B.a8,null,null,null,null,14,B.d1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.Lj,null,null,null)
 B.B2=new A.k(!0,B.a8,null,null,null,null,11,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.YU=new A.k(!0,B.a8,null,null,null,null,12,B.a_,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.Z1=new A.k(!0,null,null,null,null,null,null,B.v,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
