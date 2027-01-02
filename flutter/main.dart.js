@@ -47246,7 +47246,7 @@ o=o==="mana_potion"?B.RP:null
 q.a.agR(s,p.a,p.b,n,r,o)},
 $S:0}
 A.am9.prototype={
-$0(){var s,r,q,p,o,n,m=this.b,l=m.c,k=B.Oa.h(0,l)
+$0(){var s,r,q,p,o,n,m=this.b,l=m.c,k=B.Ob.h(0,l)
 k.toString
 s=$.c6.h(0,k)
 k=m.x
@@ -47257,7 +47257,7 @@ k=m.at
 p=k<0?0:k/0.7
 k=m.a
 o=m.b
-l=B.Ob.h(0,l)
+l=B.Oa.h(0,l)
 l.toString
 n=m.y
 if(n>0)n/=0.15
@@ -93748,14 +93748,14 @@ B.O7=new A.c8(["*",B.Kc,"+",B.LQ,"-",B.KM,".",B.Lf,"/",B.JB,"0",B.M8,"1",B.M2,"2
 B.vx={barrel:0,crates:1,brazier:2,crystal:3,pillar:4,pillar_broken:5,lion_statue:6,stone_lantern:7,urn:8,ferns:9,fallen_block:10,rubble_heap:11}
 B.O8=new A.bm(B.vx,[0.44,0.6,0.47,0.66,4.5,1.6,2.3,1.15,0.5,0.45,0.6,0.5],t.dW)
 B.O9=new A.bm(B.vx,[0.16,0.24,0.13,0.22,0.4,0.35,0.5,0.22,0.18,0.05,0.35,0.3],t.dW)
-B.Oa=new A.c8([B.i0,"sprites/slime.png",B.i1,"sprites/goblin.png",B.i2,"sprites/goblin_archer.png",B.i3,"sprites/bat.png",B.i4,"sprites/kobold.png"],A.ad("c8<iA,B>"))
-B.Ou=new A.mg(30,0.55,6,0.3,2,8,!1,!1)
-B.Or=new A.mg(45,1,8,0.28,4,12,!1,!1)
-B.Ot=new A.mg(35,0.8,7,0.28,5,14,!0,!1)
-B.Os=new A.mg(25,1.4,5,0.3,2,10,!1,!0)
-B.Oq=new A.mg(50,0.9,9,0.28,5,14,!1,!1)
-B.aX=new A.c8([B.i0,B.Ou,B.i1,B.Or,B.i2,B.Ot,B.i3,B.Os,B.i4,B.Oq],A.ad("c8<iA,mg>"))
-B.Ob=new A.c8([B.i0,0.36,B.i1,0.62,B.i2,0.62,B.i3,0.4,B.i4,0.58],A.ad("c8<iA,t>"))
+B.Or=new A.mg(30,0.55,6,0.39,2,8,!1,!1)
+B.Oq=new A.mg(45,1,8,0.36,4,12,!1,!1)
+B.Os=new A.mg(35,0.8,7,0.36,5,14,!0,!1)
+B.Ot=new A.mg(25,1.4,5,0.39,2,10,!1,!0)
+B.Ou=new A.mg(50,0.9,9,0.36,5,14,!1,!1)
+B.aX=new A.c8([B.i0,B.Or,B.i1,B.Oq,B.i2,B.Os,B.i3,B.Ot,B.i4,B.Ou],A.ad("c8<iA,mg>"))
+B.Oa=new A.c8([B.i0,0.47,B.i1,0.81,B.i2,0.81,B.i3,0.52,B.i4,0.75],A.ad("c8<iA,t>"))
+B.Ob=new A.c8([B.i0,"sprites/slime.png",B.i1,"sprites/goblin.png",B.i2,"sprites/goblin_archer.png",B.i3,"sprites/bat.png",B.i4,"sprites/kobold.png"],A.ad("c8<iA,B>"))
 B.OP={KeyA:0,KeyB:1,KeyC:2,KeyD:3,KeyE:4,KeyF:5,KeyG:6,KeyH:7,KeyI:8,KeyJ:9,KeyK:10,KeyL:11,KeyM:12,KeyN:13,KeyO:14,KeyP:15,KeyQ:16,KeyR:17,KeyS:18,KeyT:19,KeyU:20,KeyV:21,KeyW:22,KeyX:23,KeyY:24,KeyZ:25,Digit1:26,Digit2:27,Digit3:28,Digit4:29,Digit5:30,Digit6:31,Digit7:32,Digit8:33,Digit9:34,Digit0:35,Minus:36,Equal:37,BracketLeft:38,BracketRight:39,Backslash:40,Semicolon:41,Quote:42,Backquote:43,Comma:44,Period:45,Slash:46}
 B.vp=new A.bm(B.OP,["a","b","c","d","e","f","g","h","i","j","k","l","m","n","o","p","q","r","s","t","u","v","w","x","y","z","1","2","3","4","5","6","7","8","9","0","-","=","[","]","\\",";","'","`",",",".","/"],t.li)
 B.ON={"zh-Hant":0,"zh-TW":1,"zh-MO":2,"zh-HK":3,ja:4,ko:5,zh:6,"zh-Hans":7,"zh-CN":8}
